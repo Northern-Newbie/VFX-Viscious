@@ -1,0 +1,6 @@
+{
+  "name": "ViscousFX",
+  "description": "Real-time 3D viscous mud coating shader lab and Google Drive VFX asset studio for VRChat, Blender, and MMD look-development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
